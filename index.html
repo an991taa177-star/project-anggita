@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dewi Anggita Sari — Personal Portfolio</title>
+    <meta name="description" content="Personal portfolio website of Dewi Anggita Sari, a Software Engineering student and aspiring Web Developer from SMK Negeri 1 Bukateja.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a href="#home" class="brand">Dewi Anggita</a>
+
+            <button
+                type="button"
+                class="nav-toggle"
+                id="nav-toggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-links" id="nav-menu">
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact" class="nav-cta">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+            <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+            <div class="hero-content">
+                <p class="hero-badge">Hello, I'm</p>
+                <h1>Dewi Anggita Sari</h1>
+                <p class="hero-role">Software Engineering Student &amp; Web Developer</p>
+                <p class="hero-subtitle">
+                    Crafting clean, thoughtful, and soft-aesthetic web experiences while learning and building real digital projects.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">See My Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="about-wrapper">
+                    <div class="about-img reveal">
+                        <img src="img/p.jpeg" alt="Portrait of Dewi Anggita Sari">
+                        <div class="image-caption">
+                            <span>PERSONAL PORTFOLIO</span>
+                        </div>
+                    </div>
+
+                    <div class="about-content reveal">
+                        <span class="section-label">GET TO KNOW ME</span>
+                        <h2>Behind the <span>Person</span></h2>
+                        <p class="about-intro">
+                            Hello, I'm a Software Engineering student at SMK Negeri 1 Bukateja.
+                        </p>
+                        <p>
+                            I have a strong interest in web development and technology. I enjoy learning new things,
+                            exploring creative ideas, and developing digital experiences through clean website creation.
+                        </p>
+                        <p>
+                            I'm a disciplined, responsible, and adaptable person who is always motivated to improve
+                            my skills and gain new experiences in web development. I'm excited to contribute my
+                            knowledge and creativity to projects that make a positive impact.
+                        </p>
+
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <span>01</span>
+                                <div>
+                                    <h4>My Interest</h4>
+                                    <p>Web Development &amp; Technology</p>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <span>02</span>
+                                <div>
+                                    <h4>My Focus</h4>
+                                    <p>Learning &amp; Creating</p>
+                                </div>
+                            </div>
+
+                            <div class="detail-item">
+                                <span>03</span>
+                                <div>
+                                    <h4>My Goal</h4>
+                                    <p>Growing as a Web Developer</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">MY JOURNEY</span>
+                    <h2>Education &amp; <span>Background</span></h2>
+                </div>
+
+                <div class="education-card reveal">
+                    <div class="education-year">
+                        <span>SMK &bull; RPL</span>
+                        <small>Software Engineering</small>
+                    </div>
+                    <div class="education-content">
+                        <h3>SMK Negeri 1 Bukateja</h3>
+                        <h4>Rekayasa Perangkat Lunak</h4>
+                        <p>
+                            I am currently studying Software Engineering, where I learn programming fundamentals,
+                            website development, database management, and modern software technologies through
+                            hands-on school projects.
+                        </p>
+                        <div class="education-tags">
+                            <span>HTML &amp; CSS</span>
+                            <span>Laravel</span>
+                            <span>PHP &amp; Database</span>
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">WHAT I WORK WITH</span>
+                    <h2>Skills &amp; <span>Tools</span></h2>
+                    <p class="section-description">
+                        Technologies and tools I learn and use to design, build, and manage web projects.
+                    </p>
+                </div>
+
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <span class="skill-index">01</span>
+                        <h3>Frontend</h3>
+                        <p>Structuring clean, accessible pages and responsive layouts with soft modern styling.</p>
+                        <div class="tag-list">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Bootstrap</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-index">02</span>
+                        <h3>Backend &amp; Database</h3>
+                        <p>Building dynamic web pages, CRUD dashboards, and structured relational data.</p>
+                        <div class="tag-list">
+                            <span>PHP</span>
+                            <span>Laravel</span>
+                            <span>MySQL</span>
+                            <span>Python</span>
+                        </div>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <span class="skill-index">03</span>
+                        <h3>Tools &amp; Workflow</h3>
+                        <p>Everyday environment for coding, testing locally, and documenting project work.</p>
+                        <div class="tag-list">
+                            <span>VS Code</span>
+                            <span>GitHub Copilot</span>
+                            <span>XAMPP</span>
+                            <span>phpMyAdmin</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="section-label">MY SELECTED WORK</span>
+                    <h2>Projects &amp; <span>Creations</span></h2>
+                    <p class="section-description">
+                        A collection of my learning journey, creativity, and hands-on experience in web development.
+                        Click any card to preview more screenshots.
+                    </p>
+                </div>
+
+                <div class="project-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card reveal">
+                        <button
+                            type="button"
+                            class="project-trigger"
+                            data-project="bakso"
+                            aria-label="Preview BaksoGaluh. website screenshots"
+                        >
+                            <div class="project-media">
+                                <img src="img/b.jpeg" alt="BaksoGaluh. culinary business website homepage">
+                                <span class="project-badge">2 Screenshots</span>
+                            </div>
+                            <div class="project-body">
+                                <h3>BaksoGaluh.</h3>
+                                <p>
+                                    A local culinary website presenting menu highlights, brand story, product catalog,
+                                    and contact information in a clean landing page.
+                                </p>
+                                <div class="tag-list">
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                    <span>Bootstrap</span>
+                                </div>
+                                <span class="project-link">View preview <span aria-hidden="true">&rarr;</span></span>
+                            </div>
+                        </button>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card reveal">
+                        <button
+                            type="button"
+                            class="project-trigger"
+                            data-project="vogue"
+                            aria-label="Preview Vogue Modeling website screenshots"
+                        >
+                            <div class="project-media">
+                                <img src="img/v.jpeg" alt="Vogue Modeling website gallery page">
+                                <span class="project-badge">2 Screenshots</span>
+                            </div>
+                            <div class="project-body">
+                                <h3>Vogue Modeling</h3>
+                                <p>
+                                    An editorial-style modeling website featuring a magazine-inspired gallery and
+                                    course showcase including basic, runway, and photoshoot classes.
+                                </p>
+                                <div class="tag-list">
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                    <span>PHP</span>
+                                    <span>MySQL</span>
+                                </div>
+                                <span class="project-link">View preview <span aria-hidden="true">&rarr;</span></span>
+                            </div>
+                        </button>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card reveal">
+                        <button
+                            type="button"
+                            class="project-trigger"
+                            data-project="cineby"
+                            aria-label="Preview CINEBY Premiere website screenshots"
+                        >
+                            <div class="project-media">
+                                <img src="img/c.jpeg" alt="CINEBY Premiere cinema management dashboard">
+                                <span class="project-badge">2 Screenshots</span>
+                            </div>
+                            <div class="project-body">
+                                <h3>CINEBY Premiere</h3>
+                                <p>
+                                    A cinema management dashboard for organizing film schedules, managing movie listings,
+                                    booking tickets, and tracking order history.
+                                </p>
+                                <div class="tag-list">
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                    <span>PHP</span>
+                                    <span>MySQL</span>
+                                </div>
+                                <span class="project-link">View preview <span aria-hidden="true">&rarr;</span></span>
+                            </div>
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-card reveal">
+                    <div class="contact-copy">
+                        <span class="section-label">GET IN TOUCH</span>
+                        <h2>Contact <span>Me</span></h2>
+                        <p class="contact-description">
+                            Feel free to reach out for inquiries, collaborations, or learning opportunities.
+                            I'm open to connecting with fellow developers, recruiters, and anyone interested in web development.
+                        </p>
+                        <div class="contact-status">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            Open to internship &amp; collaboration
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <div class="contact-item">
+                            <span class="contact-label">EMAIL</span>
+                            <a href="mailto:an991ta177@gmail.com" class="contact-value">an991ta177@gmail.com</a>
+                            <button type="button" class="copy-btn" id="copy-email" data-email="an991ta177@gmail.com">
+                                Copy email
+                            </button>
+                        </div>
+
+                        <div class="contact-item">
+                            <span class="contact-label">PHONE &amp; WHATSAPP</span>
+                            <a href="tel:+6281227559593" class="contact-value">+62 812 2755 9593</a>
+                            <a
+                                href="https://wa.me/6281227559593"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="copy-btn whatsapp-link"
+                            >
+                                Chat on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="current-year">2026</span> Dewi Anggita Sari. Built with care.</p>
+            <a href="#home" class="back-to-top">Back to top &uarr;</a>
+        </div>
+    </footer>
+
+    <!-- PROJECT PREVIEW MODAL -->
+    <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" aria-label="Close preview" data-close-modal>&times;</button>
+
+            <div class="modal-gallery">
+                <div class="modal-stage">
+                    <img id="modal-image" src="img/b.jpeg" alt="Project screenshot">
+                </div>
+                <div class="modal-gallery-controls">
+                    <button type="button" class="gallery-nav" id="gallery-prev" aria-label="Previous screenshot">&larr;</button>
+                    <div class="modal-thumbs" id="modal-thumbs"></div>
+                    <button type="button" class="gallery-nav" id="gallery-next" aria-label="Next screenshot">&rarr;</button>
+                </div>
+            </div>
+
+            <div class="modal-content">
+                <span class="section-label" id="modal-category">WEB PROJECT</span>
+                <h3 id="modal-title">Project Title</h3>
+                <p id="modal-description"></p>
+                <div class="tag-list" id="modal-tags"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
